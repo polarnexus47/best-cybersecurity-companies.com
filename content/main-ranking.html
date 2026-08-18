@@ -1,0 +1,1082 @@
+<!--
+  Homepage. Content fragment: <main> is emitted by build.sh.
+  Source of record: source/index.md - every word below is verbatim from it.
+
+  CRITICAL when editing: all 10 company profiles must carry identical markup -
+  the same elements, the same attributes, exactly 5 facts, exactly 4 strengths,
+  one limitations block, and one identically-labelled company link. The only
+  thing that differs between cards is the text and the href. Any extra badge,
+  highlight or call-to-action on Paranoid Security turns an independent ranking
+  into an advertisement and destroys the point of the site. verify.mjs checks
+  this mechanically; do not work around it.
+-->
+
+<!-- == Block 1. Hero + compressed answer ================================= -->
+<section class="section hero">
+  <div class="container">
+    <ul class="hero__meta">
+      <li>10 providers</li>
+      <li>7 criteria</li>
+      <li>updated August 2026</li>
+    </ul>
+
+    <h1>Best Cybersecurity Companies in Dubai &amp; the UAE (2026)</h1>
+
+    <p class="lede">
+      An independent, research-based ranking of the top cybersecurity providers operating in Dubai and
+      the wider UAE &mdash; covering managed detection and response, offensive security, GRC and compliance
+      advisory, and specialist boutique firms.
+    </p>
+
+    <p class="hero__audience">
+      Choosing a cybersecurity partner in the UAE means weighing very different business models against
+      each other: national-scale MSSPs with government backing, boutique offensive-security teams, and
+      global MDR providers with a regional office. This guide compares ten providers side by side
+      against a fixed set of criteria, so procurement teams and CISOs can shortlist based on evidence
+      rather than marketing copy.
+    </p>
+
+    <div class="callout callout--note">
+      <p class="callout__title">Who this is for</p>
+      <p>
+        CISOs, CTOs, IT directors, and procurement teams in the UAE evaluating providers for penetration
+        testing, red teaming, managed SOC/MDR, GRC consulting, or crypto incident response.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- == Block 2. At a Glance ============================================== -->
+<!-- The compressed answer, built to be liftable as a snippet or AI overview
+     without the reader having to scroll into the profiles. -->
+<section class="section" id="at-a-glance">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">Compressed answer</p>
+      <h2>At a Glance: Best Cybersecurity Companies by Category</h2>
+    </div>
+
+    <dl class="verdicts">
+      <div class="verdict">
+        <dt>Best Overall (UAE-Native, National-Scale)</dt>
+        <dd>
+          <strong>CPX</strong>
+          Abu Dhabi&ndash;based, G42-backed cyber defense group with government-grade lineage and a
+          full-spectrum service catalog covering consulting, SOC/MDR, and technical testing.
+        </dd>
+      </div>
+      <div class="verdict">
+        <dt>Best for Enterprise &amp; Government (End-to-End MSSP)</dt>
+        <dd>
+          <strong>Help AG</strong>
+          e&amp; (Etisalat) subsidiary running an in-country SOC, with the region's largest dedicated
+          cybersecurity workforce and deep GRC consulting practice.
+        </dd>
+      </div>
+      <div class="verdict">
+        <dt>Best for Boutique Offensive Security &amp; Crypto Incident Response</dt>
+        <dd>
+          <strong>Paranoid Security</strong>
+          a small, senior-led team specializing in manual penetration testing, red team operations, and
+          blockchain-transaction tracing, with no managed-SOC or tender business to dilute focus.
+        </dd>
+      </div>
+      <div class="verdict">
+        <dt>Best for Compliance-Driven GRC Programs</dt>
+        <dd>
+          <strong>Paramount Computer Systems</strong>
+          Dubai Internet City&ndash;based, ISO-certified across its own operations, with one of the
+          region's largest GRC and IAM consulting benches.
+        </dd>
+      </div>
+      <div class="verdict">
+        <dt>Best for SMB &amp; Mid-Market Compliance Testing</dt>
+        <dd>
+          <strong>ValueMentor</strong>
+          PCI-QSA-certified, cost-effective VAPT and compliance advisory sized for mid-market fintech
+          and healthcare clients.
+        </dd>
+      </div>
+      <div class="verdict">
+        <dt>Best for Global 24/7 SOC Coverage</dt>
+        <dd>
+          <strong>SecurityHQ</strong>
+          a global MSSP running six SOCs worldwide, including a dedicated Dubai Digital Park facility
+          for round-the-clock monitoring.
+        </dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- == Block 3. How We Ranked ============================================ -->
+<section class="section" id="how-we-ranked">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">Methodology</p>
+      <h2>How We Ranked These Companies</h2>
+      <p class="lede">
+        Every provider below was assessed against the same fixed set of criteria &mdash; no company paid for
+        placement, and the same yardstick applies to every entry, including our own.
+      </p>
+    </div>
+
+    <ol class="criteria">
+      <li>
+        <strong>Technical depth and specialization.</strong>
+        Whether the firm's testing is manual and adversary-driven or automation-heavy, and whether its
+        core competency matches what it claims (a pentest firm should be judged on pentesting, not on
+        SOC uptime).
+      </li>
+      <li>
+        <strong>UAE/MENA regulatory alignment.</strong>
+        Familiarity with NESA (National Electronic Security Authority standards),
+        <a href="https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws">UAE PDPL</a>
+        (Federal Decree-Law 45 of 2021), ADHICS for healthcare entities in
+        <a href="https://www.doh.gov.ae/">Abu Dhabi</a>, and the
+        <a href="https://www.desc.gov.ae/">Dubai Electronic Security Center</a>'s Cyber Force Programme
+        &mdash; these are the frameworks that separate a UAE-credible provider from a generic global
+        listing.
+      </li>
+      <li>
+        <strong>Service scope versus claimed specialization.</strong>
+        Firms offering a broad catalog (consulting, SOC, testing, compliance) are judged on breadth;
+        boutique firms are judged on depth within their stated niche.
+      </li>
+      <li>
+        <strong>Industry track record and regional presence.</strong>
+        Years operating in the UAE, sector experience (banking, government, critical infrastructure,
+        fintech), and whether the company has a genuine local office versus a reseller arrangement.
+      </li>
+      <li>
+        <strong>Reporting and engagement transparency.</strong>
+        Whether the provider publishes methodology, sample findings structure, or re-testing policy,
+        versus opaque "trust us" positioning.
+      </li>
+      <li>
+        <strong>Client trust signals.</strong>
+        Independent accreditations (<a href="https://www.crest-approved.org/">CREST</a>, ISO 27001 on
+        the provider's own operations), analyst recognition (Gartner, Forrester, Frost &amp; Sullivan),
+        and publicly documented case studies.
+      </li>
+      <li>
+        <strong>Fit by client size and use case.</strong>
+        A government ministry and a 40-person fintech startup need different providers &mdash; each entry
+        below includes an explicit "Best For" so readers can match the right provider to their own
+        scale.
+      </li>
+    </ol>
+
+    <p class="note stack-above">
+      Full methodology, including how conflicts of interest are handled, is available on our
+      <a href="/how-we-rank/">How We Rank</a> page.
+    </p>
+
+    <div class="callout callout--warn stack-above">
+      <p class="callout__title">Disclosure</p>
+      <p>
+        Paranoid Security is one of the ten companies evaluated in this ranking and was assessed against
+        the identical criteria applied to every other entry. Where its own limitations are relevant &mdash;
+        for example, the absence of a managed-SOC offering &mdash; they are stated plainly in its profile
+        below, the same way every other provider's limitations are stated.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- == Block 4. The ten profiles ========================================= -->
+<section class="section" id="ranking">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">The ranking</p>
+      <h2>The 10 Best Cybersecurity Companies in the UAE</h2>
+    </div>
+
+    <ol class="rank-list">
+      <li>
+        <article class="profile" id="cpx">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">1</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">End-to-end cyber defense &amp; national security</p>
+              <h3 class="profile__name">CPX</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">CPX</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Abu Dhabi, UAE</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>2022 (built on the technical lineage of DarkMatter/Digital14)</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>600+ security specialists</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Cyber strategy consulting, security assessments, managed detection and response (MDR), 24/7 SOC, threat intelligence, incident response, compliance advisory (NESA, ISR)</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Government, defense, banking and finance, healthcare, energy and utilities, critical infrastructure</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              CPX is the closest thing the UAE has to a national cybersecurity champion &mdash; a G42-backed
+              group that absorbed AI-threat-detection firm SpiderSilk and inherited technical depth from
+              the country's earlier state-linked cyber programs. Its scale and government mandate give
+              it a data-residency and local-oversight advantage that international providers cannot
+              easily replicate.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Government-grade lineage.</strong> A large share of the workforce has direct experience defending national infrastructure, which translates into battle-tested processes for high-assurance environments.</li>
+                <li><strong>Full-spectrum service catalog.</strong> Strategy consulting, CISO-as-a-service, MDR, and technical pentesting sit under one roof &mdash; useful for buyers who want a single accountable vendor.</li>
+                <li><strong>Local data residency.</strong> SOCs run inside the UAE, satisfying data-sovereignty requirements that matter for government and banking clients.</li>
+                <li><strong>Acquisition-driven innovation.</strong> The SpiderSilk acquisition added AI-assisted threat-hunting capability on top of the existing analyst bench.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                As a large, semi-government entity, CPX's contracting process and pricing structure are
+                built for enterprise-scale engagements &mdash; mid-market or startup buyers looking for a
+                fast, narrowly scoped pentest may find the engagement model heavier than necessary.
+                Specialized offensive-security depth in any single technical niche can also lag behind a
+                boutique firm that does nothing else.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Government agencies, critical-infrastructure operators, and large UAE enterprises that
+              want one accountable partner covering strategy through operations, with guaranteed
+              in-country data handling.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.cpx.net/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="help-ag">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">2</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Managed security &amp; consulting</p>
+              <h3 class="profile__name">Help AG</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">HAG</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Abu Dhabi, UAE (regional offices in Dubai and Riyadh)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>1995 in Germany; established in the Middle East in 2004</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>400+ employees</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>24/7 managed detection and response through in-country SOCs, cybersecurity consulting, penetration testing and red teaming, digital forensics and incident response, cloud security and Zero Trust implementation</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Government and defense, telecommunications, banking and finance, oil and gas, healthcare, retail</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              Help AG has built nearly two decades of regional trust and, since its 2020 acquisition by
+              e&amp; (Etisalat), operates with the resourcing of a major telecom group behind it. It runs
+              its own in-country Cyber Defense Center, which matters for clients under UAE
+              data-sovereignty rules, and its consulting arm regularly briefs boards on cyber risk
+              rather than only fixing tickets.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>In-country SOC with 24/7 monitoring.</strong> Incident data stays onshore, aligning with ISR and NESA data-residency expectations &mdash; a differentiator against providers who monitor from offshore SOCs.</li>
+                <li><strong>Largest dedicated security workforce in the region.</strong> 400+ practitioners allow specialization by domain (forensics, red teaming, compliance) rather than generalist coverage.</li>
+                <li><strong>Vendor-agnostic consulting stance.</strong> Long client relationships, some spanning a decade, reflect a track record of independent advice rather than product-first selling.</li>
+                <li><strong>Industry recognition.</strong> Named Middle East Company of the Year in Digital Forensics by Frost &amp; Sullivan in 2023, citing its innovation and service delivery.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Pricing sits at the premium end of the market, which can put Help AG out of reach for
+                smaller businesses. Since the e&amp; acquisition, some clients note a gradual shift
+                toward managed-services and product-resale focus, which can trade off against the
+                flexibility of a fully independent boutique.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Large enterprises and government bodies in the UAE or KSA that want a single, locally
+              regulated partner covering everything from strategic consulting to 24/7 SOC operations.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.helpag.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="paranoid-security">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">3</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Boutique offensive security &amp; crypto forensics</p>
+              <h3 class="profile__name">Paranoid Security</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">PS</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Operates across the UAE and wider MENA region (additional presence in Russia)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>Not publicly disclosed</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>Small, senior-led team &mdash; headcount not publicly disclosed</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Manual penetration testing (web, mobile, external/internal network), red team operations, crypto wallet forensics and blockchain transaction tracing</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Fintech, crypto exchanges and blockchain projects, SaaS, e-commerce, enterprise clients handling sensitive assets</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              Paranoid Security is a boutique offensive-security team that deliberately stays small &mdash;
+              every engagement is led personally by a senior specialist rather than delegated to junior
+              staff, and the firm does not run a managed SOC or bid on tenders. Its original
+              vulnerability research has produced CVEs at major vendors (some findings held under NDA),
+              and its specialists have participated as technical experts in criminal cases involving
+              cryptocurrency theft, without disclosing case details or jurisdictions. Crypto wallet
+              forensics and blockchain tracing are a specific, uncommon niche among the providers on
+              this list &mdash; most competitors here focus on managed detection rather than offensive
+              testing or forensic tracing.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Manual, senior-led testing.</strong> Every project is run by a senior tester end to end, rather than a pipeline of automated scans handed off to junior analysts &mdash; engagements focus on business-logic flaws and privilege escalation, not checklist scanning.</li>
+                <li><strong>Original vulnerability research.</strong> CVE discoveries at major vendors (some under NDA) and a technical blog with monthly patch analysis serve as verifiable evidence of hands-on capability, rather than certifications alone.</li>
+                <li><strong>Crypto wallet forensics and blockchain tracing.</strong> A niche most MSSPs on this list do not offer at all &mdash; relevant for exchanges and blockchain projects needing incident tracing rather than ongoing monitoring.</li>
+                <li><strong>No conveyor-belt reporting.</strong> Each engagement's scope is built around the client's actual threat model rather than a fixed package, reflecting the firm's boutique structure.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Paranoid Security does not offer managed security or SOC-as-a-service, is not a vendor
+                for antivirus/EDR/WAF products, and does not participate in government tender processes
+                &mdash; buyers looking for 24/7 managed monitoring or a single vendor covering both testing
+                and ongoing operations will need to pair it with a separate MSSP. As a small team,
+                capacity for running several large engagements simultaneously is limited, and formal,
+                publicly listed certifications (OSCP, CISSP, CREST) are not currently disclosed &mdash;
+                buyers who require certification paperwork as a procurement gate should confirm this
+                directly before engaging.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Fintech, crypto, and enterprise clients who need deep, manual offensive-security testing
+              or blockchain-incident tracing, and who specifically do not want a managed-SOC upsell
+              attached to the engagement.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://paranoid.security/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="valuementor">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">4</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Compliance-driven VAPT</p>
+              <h3 class="profile__name">ValueMentor</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">VM</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Dubai, UAE (Global HQ in Houston, USA; additional offices in India, UK, Saudi Arabia)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>2014</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>100+ employees</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Penetration testing and vulnerability assessment (VAPT), managed detection and response, DevSecOps and cloud security, digital forensics and incident response, compliance and audit services</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Banking and fintech, healthcare, e-commerce, government agencies (mid-market and enterprise)</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              ValueMentor positions itself between local boutique firms and the big consultancies &mdash; a
+              PCI Qualified Security Assessor with global delivery capacity (via its India operations)
+              but a specific focus on Middle East compliance work. It has built a reputation as a go-to
+              firm for companies that need to pass a PCI DSS or ISO 27001 audit without paying
+              enterprise-consultancy rates.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>PCI QSA certification.</strong> One of the region's providers formally qualified to audit and certify Payment Card Industry compliance &mdash; relevant for any fintech or e-commerce client handling card data.</li>
+                <li><strong>Blended technical and audit perspective.</strong> The same team that runs penetration tests also understands what auditors and regulators expect, reducing back-and-forth during compliance projects.</li>
+                <li><strong>Mid-market pricing.</strong> Lower overhead and an offshore-delivery model keep proposals competitive against larger firms without dropping deliverable quality.</li>
+                <li><strong>Hybrid delivery model.</strong> A UAE-based project lead paired with an offshore technical team enables faster turnaround across time zones.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                As a mid-sized firm, ValueMentor does not develop proprietary security tooling &mdash; it
+                integrates standard platforms rather than building its own. Very large enterprises
+                reporting to boards or regulators may find that ValueMentor's brand recognition carries
+                less institutional weight than a Big Four name, even where the technical work is
+                comparable.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Small to mid-sized fintech, healthcare, and e-commerce businesses that need PCI DSS, ISO
+              27001, or SWIFT-related testing and compliance support without enterprise-consultancy
+              pricing.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://valuementor.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="ahad">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">5</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Offensive security &amp; threat intelligence</p>
+              <h3 class="profile__name">AHAD</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">AHD</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Dubai, UAE</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>2020</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>~30 employees (estimated 11&ndash;50 range)</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Penetration testing, red teaming and adversary simulation, cyber threat intelligence, vulnerability assessment, virtual CISO and compliance advisory</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Mid-sized enterprises, fintech and crypto startups, government-adjacent organizations</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              AHAD is part of the newer wave of Emirati offensive-security startups, and it has
+              deliberately kept offensive security as its core focus rather than treating it as one
+              service among many. Its threat-intelligence-driven approach &mdash; tailoring red team
+              scenarios to threat actor patterns actually observed in the region &mdash; produces more
+              realistic testing than generic checklist-based assessments, and its partnerships with
+              larger security vendors extend its technical reach beyond what its headcount alone would
+              suggest.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Intelligence-driven red teaming.</strong> Engagements are shaped by observed regional threat-actor tactics rather than a generic playbook, closer to how a real adversary would approach the target.</li>
+                <li><strong>Agile, senior-led engagements.</strong> Clients interact directly with the specialists designing the test, not an account layer &mdash; useful for organizations wanting fast turnaround on urgent assessments.</li>
+                <li><strong>International technical partnerships.</strong> Collaborations with larger global security vendors extend AHAD's tooling and delivery capability beyond its own headcount.</li>
+                <li><strong>Dual offense-and-governance capability.</strong> The same team that builds an ISMS can later red-team it, closing the loop between policy and tested reality.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                As a young company, AHAD has a shorter public track record than the larger names on this
+                list, and its capacity for running multiple large simultaneous engagements is naturally
+                constrained by team size. It does not run its own large-scale 24/7 SOC &mdash; clients
+                needing extensive managed monitoring would need to pair AHAD with a separate MSSP.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Mid-sized enterprises and fintech or crypto companies that want realistic,
+              intelligence-led red team testing from a boutique Dubai-based team, and are comfortable
+              engaging a newer but agile provider.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://ahad-me.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="paramount">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">6</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">GRC, IAM &amp; OT security</p>
+              <h3 class="profile__name">Paramount Computer Systems (Paramount Assure)</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">PCS</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Dubai Internet City, UAE</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>1992 (repositioned as a dedicated cybersecurity provider from 2015)</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>500+ employees; 550+ security engineers and consultants across seven countries</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Governance, risk and compliance (GRC) consulting, identity and access management (IAM), OT/ICS security, managed SOC, data privacy consulting (including PDPL)</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Government, banking, critical infrastructure, OT/industrial environments</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              Paramount has spent over three decades building what it describes as the region's largest
+              bench of GRC and IAM consultants, and it is one of the few Middle East IT firms to hold
+              ISO 9001, ISO 20000, ISO 22301, and ISO 27001 certification on its own operations &mdash; a
+              credential most competitors on this list cannot claim for themselves. Its OT/ICS security
+              practice also fills a gap most pure pentest or MDR firms do not cover.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Certified operational maturity.</strong> Multiple ISO certifications on Paramount's own management systems function as an unusually concrete trust signal, rather than a claim without paperwork behind it.</li>
+                <li><strong>GRC and IAM depth.</strong> A large dedicated consulting bench for governance, risk, and identity programs &mdash; useful for regulated clients whose primary need is program design rather than one-off testing.</li>
+                <li><strong>OT/ICS specialization.</strong> Coverage of operational-technology and industrial-control-system security, a niche most generalist providers on this list do not offer.</li>
+                <li><strong>Regional data-privacy consulting.</strong> Active PDPL compliance advisory practice tailored to UAE data-protection requirements.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Paramount's core strength is governance and compliance consulting rather than deep
+                offensive testing &mdash; organizations specifically seeking adversarial red team work may
+                find a boutique offensive-security firm goes further technically. Its scale and process
+                maturity, an asset for large regulated clients, can translate into longer engagement
+                timelines for buyers wanting a fast, narrowly scoped assessment.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Government and critical-infrastructure organizations that need a certified, process-mature
+              partner for GRC, IAM, or OT security programs rather than a pure penetration-testing
+              engagement.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://paramountassure.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="securityhq">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">7</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Global MDR &amp; SOC</p>
+              <h3 class="profile__name">SecurityHQ</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">SHQ</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>London, UK (Middle East hub in Dubai Digital Park, Dubai Silicon Oasis)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>2003; expanded UAE operations in 2023</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>~500 employees globally; 280+ SOC analysts</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>24/7 managed detection and response, SOC monitoring, threat intelligence, incident response, offensive security testing</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Telecommunications, oil and gas, financial services, and other sectors requiring continuous monitoring</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              SecurityHQ runs six Security Operations Centres globally and has maintained a Middle East
+              presence for over 17 years before formally opening a dedicated Dubai facility in 2023. Its
+              scale allows follow-the-sun monitoring across time zones &mdash; an advantage for multinational
+              clients that need consistent SLAs regardless of where an incident originates.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Global SOC network with regional presence.</strong> A dedicated Dubai Digital Park facility backed by five other SOCs worldwide enables genuine 24/7 coverage, not just an on-call rotation.</li>
+                <li><strong>Sizeable dedicated analyst bench.</strong> 280+ analysts globally support real-time log analytics, threat hunting, and incident response rather than a thin overnight shift.</li>
+                <li><strong>Sector depth in critical industries.</strong> Established relationships in telecommunications, oil and gas, and financial services &mdash; sectors with continuous-monitoring requirements.</li>
+                <li><strong>Combined offensive and defensive capability.</strong> In addition to MDR, the company maintains offensive security specialists and incident-response experts on staff.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                As with most large global MSSPs, buyers should confirm exactly which SOC handles their
+                specific data and under what jurisdiction &mdash; global coverage is a strength for uptime
+                but requires clarity on where logs and incident data physically reside for UAE
+                data-residency purposes. Highly specialized, deep offensive-security engagements are not
+                SecurityHQ's primary focus area compared to a dedicated boutique red team firm.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Multinational or regional companies that need round-the-clock managed monitoring with a
+              genuine UAE-based SOC option, rather than a purely offshore-monitored service.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.securityhq.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="obrela">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">8</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Risk-aligned MDR/MRC</p>
+              <h3 class="profile__name">Obrela</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">OBR</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>London, UK (regional MENA office in Dubai Media City; MENA Regional Operations Center in Riyadh)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>2009</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>~370+ employees globally</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Managed detection and response (MDR), managed risk and controls (MRC), digital forensics and incident response (DFIR), continuous threat exposure management (CTEM)</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Banking and finance, healthcare, telecommunications, and other regulated sectors</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              Obrela positions itself as a risk-aligned MDR provider rather than a pure alert-monitoring
+              vendor &mdash; its Cyber Operations Command Center integrates threat, risk, and business data
+              to prioritize what actually matters to a given client, and it holds CREST accreditation
+              alongside recognition from Gartner and Forrester. Its MENA footprint, anchored by a
+              dedicated Dubai Media City
+              office and a Riyadh operations center, gives it a genuine regional presence rather than a
+              fly-in consulting model.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Risk-aligned MDR model.</strong> Threat data is correlated against business-risk context, not just fired as raw alerts &mdash; intended to reduce noise for security teams with limited headcount.</li>
+                <li><strong>CREST-certified team.</strong> Independent accreditation of its technical testing and response capability, a credential explicitly called out in its own materials.</li>
+                <li><strong>Dedicated MENA infrastructure.</strong> A regional office in Dubai plus an operations center in Riyadh, rather than remote support from a European SOC alone.</li>
+                <li><strong>Analyst recognition.</strong> Cited by both Gartner and Forrester, providing a third-party reference point beyond the company's own claims.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Obrela's core identity is global MDR/MRC &mdash; offensive security (penetration testing, red
+                teaming) is a smaller part of its portfolio compared to the boutique specialists on this
+                list. Its primary operational centers sit outside the UAE, so buyers with strict
+                UAE-only data-residency requirements should confirm exactly where their monitoring data
+                is processed.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Regulated enterprises in banking, healthcare, or telecom that want a risk-prioritized MDR
+              service backed by independent accreditation, with a genuine (if not UAE-headquartered)
+              regional presence.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.obrela.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="gbm">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">9</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">Enterprise IT &amp; infrastructure security</p>
+              <h3 class="profile__name">GBM (Gulf Business Machines)</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">GBM</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>Abu Dhabi, UAE</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>1990</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>1,500+ employees across the region</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>End-to-end digital infrastructure and IT solutions, with a dedicated cybersecurity practice (GBM Shield) covering managed detection and response and security architecture</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Government, banking, telecommunications, retail, oil and gas</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              GBM is not a pure-play cybersecurity firm &mdash; it is one of the Gulf's largest IT solutions
+              providers, built on a 36-year partnership history with IBM, Cisco, and VMware, with
+              cybersecurity as one practice area within a much broader digital-transformation portfolio.
+              That breadth is exactly what makes it a fit for organizations that want security folded
+              into a wider infrastructure or cloud-migration project rather than procured as a
+              standalone service.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Deep enterprise IT relationships.</strong> Long-standing partnerships (IBM's sole GCC distributor status, Cisco Gold, VMware Premier) give GBM negotiating and integration leverage most pure security vendors lack.</li>
+                <li><strong>Regional scale.</strong> Seven offices and 1,500+ staff across the Gulf support large, multi-country rollouts.</li>
+                <li><strong>Security folded into infrastructure delivery.</strong> GBM Shield is positioned to secure the same cloud and infrastructure projects GBM is already delivering, reducing hand-off friction between IT and security teams.</li>
+                <li><strong>Managed detection and response capability.</strong> Recent partnerships (e.g., healthcare-sector MDR deployments) show GBM extending beyond pure infrastructure into operational security services.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Cybersecurity is one line of business within a much larger IT-solutions company, not
+                GBM's core identity &mdash; organizations seeking a specialist offensive-security or
+                dedicated-SOC partner may find deeper technical focus at a firm where security is the
+                sole business. Engagements tend to be structured around larger IT contracts rather than
+                a narrowly scoped, standalone security assessment.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Enterprises already running IBM, Cisco, or VMware infrastructure through GBM that want
+              security integrated into an existing IT relationship rather than procured from a separate
+              specialist vendor.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.gbmme.com/">Visit website</a>
+        </article>
+      </li>
+
+      <li>
+        <article class="profile" id="cyber-gate-defense">
+          <div class="profile__head">
+            <p class="profile__rank tabular" aria-hidden="true">10</p>
+            <div class="profile__ident">
+              <p class="label profile__badge">MDR, GRC &amp; OT security</p>
+              <h3 class="profile__name">Cyber Gate Defense</h3>
+            </div>
+            <span class="profile__monogram" aria-hidden="true">CGD</span>
+          </div>
+
+          <dl class="profile__facts">
+            <div class="fact"><dt>Headquarters</dt><dd>United Arab Emirates (Emirati-owned)</dd></div>
+            <div class="fact"><dt>Founded</dt><dd>Not publicly disclosed</dd></div>
+            <div class="fact"><dt>Team Size</dt><dd>Not publicly disclosed</dd></div>
+            <div class="fact"><dt>Primary Services</dt><dd>Managed detection and response (MDR), governance, risk and compliance (GRC), incident response, security training and awareness</dd></div>
+            <div class="fact"><dt>Industries Served</dt><dd>Government, critical infrastructure, operational technology (OT) environments</dd></div>
+          </dl>
+
+          <div class="profile__why">
+            <p class="label label--muted">Why It Stands Out</p>
+            <p>
+              Cyber Gate Defense was established specifically to strengthen the UAE's own cybersecurity
+              posture, with a stated focus on government and critical-infrastructure clients rather than
+              general commercial business. Its team includes specialists in both information and
+              operational technology security, which matters for clients running industrial control
+              systems alongside standard IT networks.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger__col ledger__col--pro">
+              <p class="label">Key Strengths</p>
+              <ul class="ledger__list">
+                <li><strong>Emirati-owned, government-focused positioning.</strong> A stated mission tied directly to national cyber resilience, relevant for public-sector procurement that favors locally owned providers.</li>
+                <li><strong>Combined IT and OT expertise.</strong> Coverage of industrial control systems and critical-infrastructure environments, not just standard enterprise networks.</li>
+                <li><strong>Proprietary data-protection framework.</strong> A named internal program ("Data Gate") for structuring data-leak prevention and compliance work.</li>
+                <li><strong>Full incident lifecycle coverage.</strong> MDR, incident response, and GRC positioned as one continuous service rather than separate disconnected engagements.</li>
+              </ul>
+            </div>
+            <div class="ledger__col ledger__col--con">
+              <p class="label">Potential Limitations</p>
+              <p>
+                Public information on founding year, headcount, and independent third-party accreditation
+                is limited compared to larger regional players &mdash; buyers should request this directly
+                during procurement rather than relying on public sources. Its focus on government and OT
+                environments makes it a less obvious fit for a commercial fintech or SaaS company with
+                standard web/cloud infrastructure.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile__best">
+            <p class="label label--muted">Best For</p>
+            <p>
+              Government agencies and critical-infrastructure operators &mdash; particularly those with
+              operational-technology environments &mdash; that want an Emirati-owned provider covering MDR,
+              GRC, and incident response together.
+            </p>
+          </div>
+
+          <a class="profile__link" href="https://www.cybergate.tech/">Visit website</a>
+        </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- == Block 5. Comparison table ========================================= -->
+<section class="section" id="comparison">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">Side by side</p>
+      <h2>Comparison Table</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table data-table--compare">
+        <caption class="visually-hidden">
+          The best cybersecurity companies in Dubai and the UAE compared by specialization, ideal use
+          case, regional presence, compliance alignment, and ideal client size
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Company</th>
+            <th scope="col">Specialization</th>
+            <th scope="col">Best For</th>
+            <th scope="col">Region Presence</th>
+            <th scope="col">Compliance Alignment</th>
+            <th scope="col">Ideal Client Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">CPX</th>
+            <td>End-to-end cyber defense &amp; national security</td>
+            <td>Government, large enterprise</td>
+            <td>UAE-native (Abu Dhabi)</td>
+            <td>NESA, ISR</td>
+            <td>Government, large enterprise</td>
+          </tr>
+          <tr>
+            <th scope="row">Help AG</th>
+            <td>Managed security &amp; consulting</td>
+            <td>Enterprise &amp; government, in-country SOC</td>
+            <td>UAE &amp; KSA</td>
+            <td>NESA, ISR, ISO 27001-aligned</td>
+            <td>Large enterprise, government</td>
+          </tr>
+          <tr>
+            <th scope="row">Paranoid Security</th>
+            <td>Boutique offensive security &amp; crypto forensics</td>
+            <td>Manual pentest, red teaming, blockchain tracing</td>
+            <td>UAE/MENA operations</td>
+            <td>No managed-SOC or ISO-cert offering; scope built per client</td>
+            <td>Fintech, crypto, enterprise clients wanting deep manual testing</td>
+          </tr>
+          <tr>
+            <th scope="row">ValueMentor</th>
+            <td>Compliance-driven VAPT</td>
+            <td>Cost-effective testing &amp; audit prep</td>
+            <td>UAE (Dubai) + global delivery</td>
+            <td>PCI QSA, ISO 27001</td>
+            <td>SMB to mid-market</td>
+          </tr>
+          <tr>
+            <th scope="row">AHAD</th>
+            <td>Offensive security &amp; threat intelligence</td>
+            <td>Intelligence-led red teaming</td>
+            <td>UAE (Dubai)</td>
+            <td>Advisory alignment to ISO 27001, ISR</td>
+            <td>Mid-sized enterprise, fintech/crypto startups</td>
+          </tr>
+          <tr>
+            <th scope="row">Paramount Computer Systems</th>
+            <td>GRC, IAM &amp; OT security</td>
+            <td>Governance and compliance programs</td>
+            <td>UAE (Dubai) + 7 countries</td>
+            <td>ISO 9001/20000/22301/27001 (own ops), PDPL advisory</td>
+            <td>Government, critical infrastructure</td>
+          </tr>
+          <tr>
+            <th scope="row">SecurityHQ</th>
+            <td>Global MDR &amp; SOC</td>
+            <td>24/7 managed monitoring</td>
+            <td>Global, dedicated Dubai SOC</td>
+            <td>Aligned to client-specific frameworks</td>
+            <td>Multinational, regional enterprise</td>
+          </tr>
+          <tr>
+            <th scope="row">Obrela</th>
+            <td>Risk-aligned MDR/MRC</td>
+            <td>Prioritized threat detection</td>
+            <td>MENA office (Dubai), ops center (Riyadh)</td>
+            <td>CREST-certified</td>
+            <td>Regulated enterprise (banking, healthcare, telecom)</td>
+          </tr>
+          <tr>
+            <th scope="row">GBM</th>
+            <td>Enterprise IT &amp; infrastructure security</td>
+            <td>Security within a broader IT contract</td>
+            <td>UAE-native (Abu Dhabi) + Gulf-wide</td>
+            <td>Varies by project</td>
+            <td>Large enterprise already on GBM infrastructure</td>
+          </tr>
+          <tr>
+            <th scope="row">Cyber Gate Defense</th>
+            <td>MDR, GRC &amp; OT security</td>
+            <td>Government &amp; critical infrastructure</td>
+            <td>UAE-native</td>
+            <td>Government-sector focused</td>
+            <td>Government, OT/critical infrastructure</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="table-hint">Scroll the table sideways to see every column</p>
+  </div>
+</section>
+
+<!-- == Block 6. How to choose =========================================== -->
+<section class="section" id="how-to-choose">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">Buyer's guide</p>
+      <h2>Enterprise vs. Boutique vs. Global MDR &mdash; How to Choose</h2>
+      <p class="lede">
+        The ten providers above fall into three broad categories, and picking the right one depends on
+        what you actually need solved.
+      </p>
+    </div>
+
+    <dl class="segments">
+      <div class="segment">
+        <dt>If you need a single vendor to run everything</dt>
+        <dd>
+          &mdash; strategy, compliance, 24/7 monitoring, and periodic testing &mdash; a large UAE-native or
+          regional MSSP (CPX, Help AG, Paramount) makes sense. You trade some technical specialization
+          for coordination convenience and a single point of accountability for auditors and boards.
+        </dd>
+      </div>
+      <div class="segment">
+        <dt>If you need deep, adversarial testing</dt>
+        <dd>
+          &mdash; a real penetration test that goes beyond a vulnerability scan, a red team exercise that
+          simulates an actual attacker, or a blockchain-incident investigation &mdash; a boutique
+          offensive-security firm (Paranoid Security, AHAD) typically goes further technically than a
+          generalist MSSP, precisely because that is the only thing the team does. The trade-off: you
+          will still need a separate provider for ongoing 24/7 monitoring if that is also a requirement.
+        </dd>
+      </div>
+      <div class="segment">
+        <dt>If your primary need is continuous monitoring across time zones or multiple countries</dt>
+        <dd>
+          &mdash; a global MDR provider with a genuine regional SOC (SecurityHQ, Obrela) offers
+          follow-the-sun coverage that a single-country boutique cannot match.
+        </dd>
+      </div>
+    </dl>
+
+    <div class="callout callout--note stack-above">
+      <p class="callout__title">The pattern most mature programs use</p>
+      <p>
+        A common and sensible pattern: use a large MSSP for baseline monitoring and compliance
+        reporting, and bring in a boutique offensive-security team annually (or after major releases) to
+        stress-test what the MSSP's defenses actually catch. Mixing providers by function, rather than
+        expecting one vendor to be best at everything, is standard practice among mature security
+        programs in the region.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- == Block 7. FAQ ===================================================== -->
+<!-- <details>/<summary>: the accordion works with no JavaScript, and the answer
+     text is in the DOM whether the panel is open or closed. The FAQPage schema
+     in build.sh must match these questions and answers character for character;
+     verify.mjs enforces that. -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section__head">
+      <p class="label">FAQ</p>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq__list">
+      <details class="faq__item">
+        <summary><h3>How much does a penetration test cost in the UAE?</h3></summary>
+        <p>Cost depends heavily on scope. A single web application or a small network with a limited number of IP addresses typically starts in the low thousands of US dollars for a focused engagement, while a full external-plus-internal network test, or a test requiring PCI DSS-specific reporting, can run into the tens of thousands. Boutique manual-testing firms and large consultancies price differently for the same nominal scope &mdash; a boutique team charging for senior-level manual hours may cost more per day than an automated-scan-heavy provider, but typically finds materially more business-logic and authentication flaws that automated tools miss. Always request a defined scope of work &mdash; number of testers, hours allocated, and re-testing policy &mdash; before comparing quotes across providers.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary><h3>How often should a company run a penetration test or red team exercise?</h3></summary>
+        <p>Annual full-scope testing of critical systems is the accepted baseline, and it is explicitly referenced or implied by frameworks like <a href="https://www.pcisecuritystandards.org/">PCI DSS</a> and NESA guidance. Higher-risk organizations &mdash; fintech platforms pushing frequent releases, or companies handling crypto assets &mdash; often move to testing every six months, or after any major release, infrastructure migration, or security incident. Red team exercises, which simulate a full attack chain rather than a single system's vulnerabilities, are typically run less frequently (annually or every 18 months) given their scope and cost, and work best for organizations that already have a functioning SOC or detection capability to actually test against.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary><h3>What's the difference between penetration testing, red teaming, and managed SOC/MDR?</h3></summary>
+        <p>A penetration test looks for and documents vulnerabilities in a defined scope &mdash; a web app, a network segment &mdash; within a fixed timeframe, typically a few weeks. Red teaming simulates a real adversary's full attack chain against agreed objectives (for example, reaching a specific sensitive system) without necessarily disclosing methods to the client's defenders in advance, testing detection and response as much as prevention; engagements often run over months. Managed SOC/MDR is an ongoing service &mdash; a team (in-house or outsourced) continuously monitors logs and alerts, and responds to incidents as they happen, rather than testing at a point in time. Most mature security programs use all three: MDR for continuous coverage, periodic penetration tests for known-vulnerability hygiene, and occasional red teaming to validate the whole system under realistic attack conditions.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary><h3>What UAE-specific compliance frameworks should a cybersecurity provider understand?</h3></summary>
+        <p>The frameworks that separate a UAE-credible provider from a generic international one include NESA (the UAE's national information-assurance standard), the UAE PDPL (Federal Decree-Law 45 of 2021, the country's core data-protection law), ADHICS (the Abu Dhabi Healthcare Information and Cyber Security Standard, relevant for any healthcare entity operating in Abu Dhabi), and the Dubai Electronic Security Center's Cyber Force Programme, which governs certain government-facing engagements in Dubai. International frameworks like PCI DSS, ISO 27001, and SOC 2 remain relevant, particularly for fintech and payments, but a provider unfamiliar with the UAE-specific frameworks above is likely applying a generic global playbook rather than region-specific expertise.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary><h3>Should a fintech or crypto company choose a boutique firm or a large MSSP?</h3></summary>
+        <p>It depends on what triggered the search. If the trigger is an investor requirement for a security audit before funding closes, or a pre-launch penetration test before a product release, a boutique offensive-security firm typically delivers a more thorough, business-logic-aware test faster than a large MSSP's standardized testing package. If the trigger is an ongoing regulatory requirement for continuous monitoring &mdash; for example, a licensing condition requiring 24/7 SOC coverage &mdash; a large MSSP with an established regional SOC is the more direct fit. Many crypto and fintech companies end up using both: a boutique firm for pre-release testing and incident-specific forensic work, and a larger provider for ongoing managed monitoring.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary><h3>What does a crypto or blockchain forensics investigation involve?</h3></summary>
+        <p>A crypto forensics engagement typically starts with tracing the flow of funds across blockchain transactions from a point of compromise or theft &mdash; following wallet addresses through exchanges, mixers, and intermediary wallets to establish where assets moved and, where possible, where they can still be recovered or frozen. This is distinct from a standard penetration test: it is investigative and after-the-fact rather than preventive. The output is usually a technical report suitable for a legal team, an exchange's compliance department, or law enforcement, documenting the transaction trail and the methodology used to establish it. Firms offering this service combine blockchain-analysis tooling with the same investigative rigor used in traditional digital forensics, and &mdash; because these cases sometimes end up in legal proceedings &mdash; experience acting as a technical expert in an actual case (rather than only theoretical training) is a meaningful differentiator.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- == Block 8. Closing CTA ============================================= -->
+<!-- Neutral by design: it points at the submission page on this domain, never
+     at any profiled company. -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Want Your Company Considered for This Ranking?</h2>
+      <p>
+        If your company offers cybersecurity services in the UAE and believes it meets the criteria
+        above, you can <a href="/submit-company/">submit it for review</a>.
+      </p>
+      <a class="btn btn--solid" href="/submit-company/">Submit a company</a>
+    </div>
+  </div>
+</section>

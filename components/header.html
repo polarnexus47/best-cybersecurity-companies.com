@@ -1,0 +1,50 @@
+<!--
+  Header. Shared by all 9 pages, no per-page variants.
+
+  Paths are authored absolute (/how-we-rank/) - build.sh rewrites them to
+  relative paths by page depth. So this file does not open directly in a
+  browser, only through the build.
+
+  The active menu item is NOT substituted by the build. Every link carries a
+  static data-nav, and build.sh puts the matching data-nav on <body> - CSS does
+  the rest. That way the active state does not depend on page depth.
+
+  The mobile menu is a CSS-only checkbox toggle. There is no JavaScript in this
+  project at all: nothing that affects rendering or indexing may depend on it.
+  The checkbox is moved off-screen rather than display:none, so it stays
+  keyboard-focusable and screen readers still announce its state.
+-->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="site-logo" href="/" aria-label="CyberRank - home">
+      <svg class="site-logo__mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <path d="M16 3.5 27 7.5v9.5c0 5.6-4.6 10-11 12.2C9.6 27 5 22.6 5 17V7.5z" fill="none" stroke="#00e3fd" stroke-width="1.6" stroke-linejoin="round"/>
+        <g stroke="#00e3fd" stroke-width="1.8" stroke-linecap="square">
+          <path d="M11 21.5v-4"/>
+          <path d="M16 21.5v-8"/>
+          <path d="M21 21.5v-11"/>
+        </g>
+      </svg>
+      <span class="site-logo__text">
+        <span class="site-logo__name">CyberRank</span>
+        <span class="site-logo__tagline">Independent UAE rankings</span>
+      </span>
+    </a>
+
+    <input class="nav-check" type="checkbox" id="nav-check">
+    <label class="nav-toggle" for="nav-check">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </label>
+
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+      <a href="/" data-nav="home">Rankings</a>
+      <a href="/how-we-rank/" data-nav="methodology">How We Rank</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a href="/editorial-policy/" data-nav="editorial">Editorial Policy</a>
+      <a class="btn btn--ghost nav-cta" href="/submit-company/" data-nav="submit">Submit a Company</a>
+    </nav>
+  </div>
+</header>
