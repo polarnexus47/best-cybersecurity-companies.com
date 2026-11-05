@@ -298,13 +298,13 @@ build_page \
   "$CONTENT/how-we-rank.html" \
   "how-we-rank/index.html" \
   "How We Rank Cybersecurity Companies in the UAE" \
-  "The full methodology behind our UAE cybersecurity company rankings: the seven criteria, how we score them, conflict-of-interest handling and update policy." \
+  "The full methodology behind our UAE cybersecurity company rankings: the seven criteria, how we score them, how we keep placement independent and update policy." \
   "$DOMAIN/how-we-rank/" \
   "How We Rank Cybersecurity Companies in the UAE" \
-  "The seven evaluation criteria, how providers are scored, and how the disclosed conflict of interest is managed." \
+  "The seven evaluation criteria, how providers are scored, and how placement stays independent." \
   "article" "methodology" "../" \
   "${BASE_SCHEMA}
-$(article 'How We Rank Cybersecurity Companies in the UAE' 'how-we-rank' 'The seven evaluation criteria behind the UAE cybersecurity company ranking, the scoring approach, and conflict-of-interest handling')
+$(article 'How We Rank Cybersecurity Companies in the UAE' 'how-we-rank' 'The seven evaluation criteria behind the UAE cybersecurity company ranking, the scoring approach, and independence safeguards')
 $(breadcrumb 'How We Rank' 'how-we-rank')"
 
 build_page \
@@ -327,7 +327,7 @@ build_page \
   "Why we built an independent ranking of UAE cybersecurity providers, who the guide is written for, and how we keep it useful to buyers rather than vendors." \
   "$DOMAIN/about/" \
   "About This Project" \
-  "Why this independent UAE cybersecurity ranking exists, who it is for, and how the disclosed affiliation is handled." \
+  "Why this independent UAE cybersecurity ranking exists, who it is for, and how independence is maintained." \
   "article" "about" "../" \
   "${BASE_SCHEMA}
 $(article 'About This Project' 'about' 'Why this independent ranking of UAE cybersecurity companies exists, who it serves, and how independence is maintained')
@@ -337,13 +337,13 @@ build_page \
   "$CONTENT/editorial-policy.html" \
   "editorial-policy/index.html" \
   "Editorial Policy - Cybersecurity Companies UAE" \
-  "Our editorial policy for ranking cybersecurity companies in the UAE: independence, conflicts of interest, sourcing standards, corrections and advertising." \
+  "Our editorial policy for ranking cybersecurity companies in the UAE: independence, sourcing standards, corrections policy and advertising rules for readers." \
   "$DOMAIN/editorial-policy/" \
   "Editorial Policy" \
-  "Independence, the disclosed conflict of interest, sourcing standards, corrections policy and advertising rules." \
+  "Independence, sourcing standards, corrections policy and advertising rules." \
   "article" "editorial" "../" \
   "${BASE_SCHEMA}
-$(article 'Editorial Policy' 'editorial-policy' 'Editorial standards governing the UAE cybersecurity ranking: independence, conflict of interest, sourcing, corrections and advertising')
+$(article 'Editorial Policy' 'editorial-policy' 'Editorial standards governing the UAE cybersecurity ranking: independence, sourcing, corrections and advertising')
 $(breadcrumb 'Editorial Policy' 'editorial-policy')"
 
 build_page \

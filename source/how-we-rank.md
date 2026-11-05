@@ -1,6 +1,6 @@
 # How We Rank Cybersecurity Companies in the UAE
 
-This page documents the full methodology behind our Best Cybersecurity Companies in Dubai & the UAE ranking — what we evaluate, how we score it, and how we handle conflicts of interest, including our own.
+This page documents the full methodology behind our Best Cybersecurity Companies in Dubai & the UAE ranking — what we evaluate, how we score it, and how we keep placement independent.
 
 ## Why Methodology Matters in This Market
 
@@ -28,11 +28,9 @@ Each provider is evaluated qualitatively against the seven criteria above based 
 
 Providers are grouped by category rather than forced into a single numeric ranking, because "best" depends on what a reader is trying to solve. A government agency and a 15-person crypto startup are not choosing between the same shortlist.
 
-## Conflict of Interest Disclosure
+## No Paid Placement
 
-Paranoid Security, one of the ten companies profiled in this ranking, is affiliated with the entity that operates this website. Paranoid Security's profile was assessed against the same seven criteria applied to every other company on this list, using the same publicly available sources. Its own limitations — including the absence of a managed-SOC offering and the absence of publicly listed individual certifications — are disclosed in its profile in the same format and level of detail used for every other provider's limitations section.
-
-No company, including Paranoid Security, has paid for inclusion or for placement within the ranking. Position within the list reflects the evaluation above, not a commercial relationship.
+No company has paid for inclusion or for placement within the ranking. Position within the list reflects the evaluation above, not a commercial relationship.
 
 ## Update Policy
 

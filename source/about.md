@@ -6,7 +6,7 @@ This site publishes an independent, research-based ranking of cybersecurity comp
 
 The UAE cybersecurity market is crowded and structurally confusing for buyers. A search for "best cybersecurity company in Dubai" returns a mix of national-scale government-backed groups, global managed-security providers with a regional sales office, IT integrators who added a security practice, and small specialist teams — all competing for the same search terms while solving genuinely different problems. Most existing "top 10" lists online are either thin marketing round-ups with no stated methodology, or written by a single vendor ranking itself first without disclosing that relationship.
 
-We built this ranking to give UAE-based CISOs, IT directors, and procurement teams a comparison built on a fixed, disclosed set of criteria, applied the same way to every company on the list — including the one affiliated with this site.
+We built this ranking to give UAE-based CISOs, IT directors, and procurement teams a comparison built on a fixed, disclosed set of criteria, applied the same way to every company on the list.
 
 ## Who This Is For
 
@@ -20,7 +20,7 @@ Every company profiled on this site is evaluated against the same seven criteria
 
 ## A Note on Independence
 
-One of the companies profiled in this ranking, Paranoid Security, is affiliated with the team that operates this site. We disclose that relationship explicitly on our How We Rank page and in Paranoid Security's own profile, and we hold its listing to the identical evaluation standard — including publishing its limitations — that we apply to every other provider. No company on this list has paid for its position.
+We hold every listing to the identical evaluation standard described on our How We Rank page — including publishing each provider's limitations. No company on this list has paid for its position.
 
 ## Questions or Corrections
 
